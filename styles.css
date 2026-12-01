@@ -141,6 +141,33 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 40px; font-size: 14p
   .nav-links .hide-sm { display: none; }
 }
 
+/* Blog */
+.post-meta { color: var(--muted); font-size: 14px; letter-spacing: 0.04em; margin: 0 0 10px; }
+.article h1 { margin-bottom: 18px; }
+.article h2 { font-size: 26px; margin: 40px 0 10px; }
+.article h3 { font-family: var(--serif); font-weight: 600; font-size: 20px; margin: 24px 0 6px; }
+.article p { margin: 0 0 16px; }
+.article ul { padding-left: 22px; margin: 0 0 16px; }
+.article li { margin-bottom: 6px; }
+.article .callout { margin: 0 0 28px; }
+.article .callout strong { display: block; font-family: var(--serif); font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sage-deep); margin-bottom: 10px; }
+.article .callout ul { margin: 0; }
+.article table { width: 100%; border-collapse: collapse; margin: 8px 0 24px; font-size: 15px; }
+.article th, .article td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.article thead th { background: var(--sunk); font-family: var(--serif); font-weight: 600; }
+.article tbody tr:last-child td { border-bottom: none; }
+.article .cta-row { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--line); }
+.related { color: var(--muted); font-size: 15px; margin-top: 28px; }
+
+.post-list { display: grid; gap: 16px; }
+.post-card { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; text-decoration: none; color: var(--fg); }
+.post-card:hover { border-color: var(--sage); }
+.post-card h2 { font-size: 23px; margin: 0 0 8px; }
+.post-card p { margin: 0 0 12px; color: var(--muted); font-size: 16px; }
+.post-card .post-meta { margin-bottom: 8px; }
+.read-more { color: var(--sage-deep); font-weight: 600; font-size: 15px; }
+@media (max-width: 560px) { .article table { font-size: 13.5px; } .article th, .article td { padding: 9px 8px; } }
+
 /* gameplay screenshots strip */
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; max-width: 760px; margin: 0 auto; }
 .shots figure { margin: 0; }
